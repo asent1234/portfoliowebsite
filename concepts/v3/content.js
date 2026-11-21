@@ -16,7 +16,6 @@
     grad: 'June 2028',
     gpa: '3.69',
     majors: { cs: 'B.S. Computer Science', st: 'B.S. Statistics & Data Science' },
-    thesis: 'I build the systems that put machine learning in front of real users, and I measure whether it works.',
     focus: ['AI / ML Engineering', 'Software Engineering'],
     seeking: 'Open to ML & SWE internships',
     season: 'Summer 2027',
