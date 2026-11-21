@@ -93,17 +93,16 @@
         lens: { st: 'Built around the data science community, its seminars and its Datathon' },
         tags: ['Leadership', 'Partnerships', 'Events'] },
 
-      { title: 'Spatial Pattern Analysis & Research Lab', label: 'Spatial Analysis Lab', org: 'UC Santa Barbara', kind: 'Undergraduate research', short: 'Geospatial research', role: 'Undergraduate Research Assistant', dates: 'From May 2025', yr: '2025',
+      { title: 'Spatial Pattern Analysis and Research Lab', label: 'Spatial Analysis Lab', org: 'UC Santa Barbara', kind: 'Undergraduate research', short: 'Geospatial research', role: 'Undergraduate Research Assistant', dates: 'May 2025 – Present', yr: 'now', now: true,
         logo: UCSB,
-        line: 'Meta-analysis of 150+ papers showing that geospatial models built for their local context beat general-purpose ones.',
-        summary: 'Showed, with a meta-analysis of 150+ papers, that geospatial models built for their local context beat general-purpose ones by 5–6% IoU. That result became the starting principle for the lab’s new model.',
-        numbers: [['+5–6%', 'IoU, context-aware models'], ['150+', 'papers analysed'], ['100+ hrs', 'manual work removed']],
+        line: 'Built a geospatial validation pipeline and the PostgreSQL schema behind it, so a lab can check point-of-interest data against street-view imagery.',
+        summary: 'Built the validation pipeline and database for a spatial research lab: stratified samples and POI datasets go in, street-view imagery and a human annotation dashboard check them, and a PostgreSQL schema records every match and review.',
         built: [
-          ['Meta-analysis', 'Compared reported results across 150+ papers and several regions, including India, China and Africa. IoU (intersection over union) scores how well a predicted area overlaps the true one.'],
-          ['Research database', 'A PostgreSQL database that automates ingesting, standardizing and analysing findings from those papers.'],
+          [null, 'Designed and implemented a geospatial validation pipeline ingesting stratified spatial samples and POI datasets, integrating street-view APIs with image metadata parsing and a structured annotation dashboard supporting human review workflows.'],
+          [null, 'Engineered a normalized PostgreSQL schema tracking multi-year POI match states, category validation states, and store-level observations with annotator and timestamp logging for spatial and temporal accuracy evaluation.'],
         ],
-        lens: { st: 'Meta-analysis, comparing effect sizes across studies', cs: 'Relational database design' },
-        tags: ['Meta-analysis', 'Statistical analysis', 'PostgreSQL', 'SQL'] },
+        lens: { cs: 'Data pipelines, relational schema design, annotation tooling', st: 'Spatial and temporal accuracy evaluation' },
+        tags: ['PostgreSQL', 'SQL', 'Geospatial data', 'Street-view APIs', 'Data validation'] },
     ],
 
     projects: [
