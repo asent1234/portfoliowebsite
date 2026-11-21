@@ -46,16 +46,16 @@ Double Major in B.S. Computer Science & B.S. Statistics and Data Science | GPA: 
 ### SPROUT — Plant Disease Detection Model and RAG Chatbot
 *Oct 2024 - May 2025*
 
-- Fine-tuned and optimized an ImageNet-pretrained ConvNeXt convolutional neural network (CNN) in PyTorch for plant disease identification, achieving 98.5% validation accuracy across 38 disease categories on a dataset of 110,000+ images.
-- Implemented a Retrieval-Augmented Generation (RAG) chatbot using the DeepSeek API and a ChromaDB vector database to enrich user prompts with semantically relevant context, boosting care plan accuracy by 80% over base LLM responses.
-- Containerized the full-stack application with Docker and deployed the ML pipeline to Google Cloud, eliminating 100% of environment-related errors and saving the team 10+ hours in manual deployment tasks weekly.
+- Fine-tuned a ConvNeXt V2 computer vision model in PyTorch with class-balanced sampling from a 42,617-image lab and field training pool, then cut model size by 75% with dynamic INT8 quantization for ONNX Runtime CPU inference.
+- Engineered an adaptive diagnosis engine that ranks 54 symptom questions by expected information gain and updates predictions with Bayesian inference, reaching 95.2% accuracy in simulation with 74% fewer errors than photo-only diagnosis.
+- Built a Retrieval-Augmented Generation (RAG) service over 250+ plant-care guides using BM25, BGE embeddings, and MiniLM cross-encoder reranking, with Flask background workers that prepare cited care plans while users answer diagnostic questions.
 
-### ContextLens — Real-Time Multimodal Conversation Assistant
-*Jan 2026*
+### ContextLens Neo — Real-Time Meeting Assistant
+*Jan 2026 - Nov 2026*
 
-- Built to support introverted and neurodivergent users, engineered a real-time multimodal inference pipeline combining Deepgram transcription, Gemini Vision, and Gemini reasoning to deliver contextual guidance within a Unity AR interface.
-- Implemented a sliding-window transcript engine with stateful context compression, applying prompt engineering through structured prompt templates and Gemini-based summarization to sustain coherent low-latency NLP inference across multi-turn dialogue.
-- Engineered a fault-tolerant multi-modal data fusion layer processing concurrent asynchronous speech and vision streams, normalizing signals into a unified JSON schema with graceful degradation for delayed or missing modalities pre-inference.
+- Built a local meeting copilot that streams microphone and system audio over gRPC to a C++17 speech service, combining real-time whisper.cpp transcription and speaker diarization to surface cited answers on demand in Electron and Unity XR.
+- Implemented LangGraph agent orchestration and tool calling for multi-agent workflows, then shipped an evidence-first retrieval pipeline with citation validation that cut tokens per card by 53% and wrong answers by 59% versus the routed agent team in offline evaluation.
+- Fine-tuned DeBERTa-v3 and paired it with ModernBERT natural language inference (NLI) to distinguish contradictions from deliberate revisions, correctly labeling 87% of held-out contradictions and updates with citations to both source turns.
 
 
 ## Technical Skills

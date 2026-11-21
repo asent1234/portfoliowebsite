@@ -31,7 +31,7 @@
     { id: 'experience', title: 'Experience', path: '/experience', unit: ['role', 'roles'], view: 'View role',
       blurb: 'LLM serving at UCSB, finance data and agents at Kaiser Permanente, backend at HopeKCC.' },
     { id: 'projects', title: 'Projects', path: '/projects', unit: ['project', 'projects'], view: 'View project',
-      blurb: 'A campus LLM platform, a plant-disease classifier and a live meeting copilot.' },
+      blurb: 'A plant-disease classifier, a live meeting copilot and a campus LLM platform.' },
     { id: 'resume', title: 'Resume', path: '/resume' },
     { id: 'live', title: 'Live projects', path: '/live' },
     { id: 'about', title: 'About', path: '/about' },
@@ -107,20 +107,6 @@
     ],
 
     projects: [
-      { title: 'Hephaestus', org: 'UCSB ITS', short: 'Campus LLM gateway', role: 'Multi-tenant LLM platform, built at UCSB ITS', dates: '2026 · In production', yr: 'live', now: true,
-        logo: { mono: 'H' },
-        line: 'One metered gateway to the language models UCSB hosts on its own GPUs.',
-        summary: 'A single, metered gateway to the language models UCSB hosts on its own GPUs, open to all 26,000+ students.',
-        numbers: [['26,000+', 'students with access']],
-        built: [
-          ['Gateway', 'FastAPI + LiteLLM in front of vLLM on NVIDIA Blackwell GPUs, deployed in a Harvester-managed Ubuntu environment.'],
-          ['Tenancy', 'Per-student API keys, per-model access policies, usage quotas and usage monitoring.'],
-          ['Model lineup', 'Chosen by an evaluation pipeline that scores models on coding and research tasks and on serving performance before students see them.'],
-        ],
-        lens: { cs: 'Distributed serving, API gateway design', st: 'Benchmark design for choosing models' },
-        live: null, source: null,
-        tags: ['Python', 'FastAPI', 'LiteLLM', 'vLLM', 'LLMs', 'Model evaluation', 'Kubernetes'] },
-
       { title: 'SPROUT', short: 'Leaf-photo disease ID', role: 'Plant-disease detection and care assistant', dates: 'Oct 2024 – May 2025', yr: '2025',
         logo: { src: 'logos/sprout.svg', bg: '#f6efdc' },
         line: 'Identifies plant diseases from a leaf photo, then answers care questions from plant-care documents.',
@@ -158,6 +144,20 @@
           pitch: 'Lost the thread? Press one key. A card shows what was said, who said it and what changed.',
           bg: '#101216', fg: '#eef0f4', accent: '#f2b441', accentFg: '#1d1608', icon: 'glasses' },
         tags: ['Python', 'FastAPI', 'whisper.cpp', 'C++', 'RAG', 'NLI', 'Ollama', 'Electron', 'Unity', 'Model evaluation'] },
+
+      { title: 'Hephaestus', org: 'UCSB ITS', short: 'Campus LLM gateway', role: 'Multi-tenant LLM platform, built at UCSB ITS', dates: '2026 · In production', yr: 'live', now: true,
+        logo: { mono: 'H' },
+        line: 'One metered gateway to the language models UCSB hosts on its own GPUs.',
+        summary: 'A single, metered gateway to the language models UCSB hosts on its own GPUs, open to all 26,000+ students.',
+        numbers: [['26,000+', 'students with access']],
+        built: [
+          ['Gateway', 'FastAPI + LiteLLM in front of vLLM on NVIDIA Blackwell GPUs, deployed in a Harvester-managed Ubuntu environment.'],
+          ['Tenancy', 'Per-student API keys, per-model access policies, usage quotas and usage monitoring.'],
+          ['Model lineup', 'Chosen by an evaluation pipeline that scores models on coding and research tasks and on serving performance before students see them.'],
+        ],
+        lens: { cs: 'Distributed serving, API gateway design', st: 'Benchmark design for choosing models' },
+        live: null, source: null,
+        tags: ['Python', 'FastAPI', 'LiteLLM', 'vLLM', 'LLMs', 'Model evaluation', 'Kubernetes'] },
     ]
   }
 
